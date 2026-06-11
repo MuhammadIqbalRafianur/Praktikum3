@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tugas 1"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="20dp"/>
+
+    <ImageView
+        android:id="@+id/imgLampu"
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:src="@drawable/lamp_off"/>
+
+    <Button
+        android:id="@+id/btnLampu"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="TURN ON"
+        android:layout_marginTop="20dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pilih Warna Lampu"
+        android:textSize="18sp"
+        android:layout_marginTop="20dp"/>
+
+    <RadioGroup
+        android:id="@+id/radioGroup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <RadioButton
+            android:id="@+id/rbPutih"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Putih"/>
+
+        <RadioButton
+            android:id="@+id/rbKuning"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kuning"/>
+
+        <RadioButton
+            android:id="@+id/rbBiru"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Biru"/>
+
+    </RadioGroup>
+
+</LinearLayout>
